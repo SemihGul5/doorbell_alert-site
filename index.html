@@ -1,91 +1,52 @@
-<!DOCTYPE html>
-<html lang="tr">
+<!doctype html>
+<html lang="tr" class="lang-tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kapı Zili Uyarısı, kapı zilinin çaldığını algılayarak telefonunuzu titreten ve ses çalan akıllı bir asistandır.">
-  <meta name="keywords" content="Kapı Zili Uyarısı, DoorBell Alert, doorbell detector, Abrebo Studio">
-  <meta name="author" content="Abrebo Studio">
-  <meta property="og:title" content="Kapı Zili Uyarısı">
-  <meta property="og:description" content="Kapı zilini algılar, telefonunuzu titreştirir ve sesli uyarı verir.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://username.github.io/repository/">
-  <meta property="og:image" content="assets/icon.png">
-  <meta name="theme-color" content="#070A12">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kapı Zili Uyarısı | Abrebo Studio</title>
-  <link rel="icon" href="assets/icon.png" type="image/png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <meta name="su-title-tr" content="Kapı Zili Uyarısı | Abrebo Studio">
+  <meta name="su-title-en" content="DoorBell Alert | Abrebo Studio">
+  <meta name="description" content="Kulaklık takılıyken ya da arka odadayken zil çalarsa telefonun haber versin.">
+  <meta name="theme-color" content="#14233c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kapı Zili Uyarısı | Abrebo Studio">
+  <meta property="og:description" content="Kulaklık takılıyken ya da arka odadayken zil çalarsa telefonun haber versin.">
+  <meta property="og:url" content="https://semihgul5.github.io/doorbell_alert-site/">
+  <meta property="og:image" content="https://semihgul5.github.io/doorbell_alert-site/assets/og.png">
+  <link rel="canonical" href="https://semihgul5.github.io/doorbell_alert-site/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="lang.js?v=1"></script>
 </head>
-<body data-page="home">
-  <header class="site-header">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="index.html" aria-label="Kapı Zili Uyarısı home">
-        <img class="brand-mark" src="assets/icon.png" alt="" aria-hidden="true">
-        <span data-i18n="common.shortName">Kapı Zili Uyarısı</span>
-      </a>
-      <div class="nav-actions">
-        <div class="nav-links">
-          <a href="index.html" aria-current="page" data-i18n="nav.home">Ana Sayfa</a>
-          <a href="privacy.html" data-i18n="nav.privacy">Gizlilik Politikası</a>
-          <a href="support.html" data-i18n="nav.support">Destek</a>
-        </div>
-        <div class="language-switcher" role="group" aria-label="Dil seçimi">
-          <span data-i18n="nav.language">Dil</span>
-          <button class="language-option" type="button" data-language-option="tr" aria-pressed="true">TR</button>
-          <button class="language-option" type="button" data-language-option="en" aria-pressed="false">EN</button>
-        </div>
-      </div>
+<body class="index">
+  <header class="bar">
+    <a class="brand" href="index.html"><img src="assets/favicon.png" alt="" width="40" height="40"><span class="tr">Kapı Zili Uyarısı</span><span class="en">DoorBell Alert</span></a>
+    <nav>
+      <a href="privacy.html"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a>
+      <a href="support.html"><span class="tr">Destek</span><span class="en">Support</span></a>
+      <span class="lang" role="group" aria-label="Dil / Language"><button type="button" data-set-lang="tr" aria-pressed="true">TR</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></span>
     </nav>
   </header>
-
   <main>
     <section class="hero">
-      <div class="hero-content">
-        <img class="app-icon" src="assets/icon.png" alt="Kapı Zili Uyarısı app icon">
-        <p class="eyebrow" data-i18n="home.eyebrow">Abrebo Studio sunar</p>
-        <h1 data-i18n="home.title">Kapı Zili Uyarısı</h1>
-        <p class="hero-copy" data-i18n="home.copy">Kapı zilinin çaldığını algılayarak telefonunuzu titreten ve ses çalan akıllı asistan. Kulaklık takılıyken, gürültülü bir ortamdayken veya kapı zilini duyamadığınız anlarda sizi uyarır.</p>
-        <div class="store-actions" aria-label="Download Kapı Zili Uyarısı">
-          <a class="store-button" href="https://play.google.com/store/apps/details?id=com.abrebo.doorbellalert" target="_blank" rel="noopener noreferrer" aria-label="Get Kapı Zili Uyarısı on Google Play">
-            <svg class="store-logo google-play-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-              <path fill="#00F076" d="M7.4 4.6c-.6.6-.9 1.5-.9 2.7v33.4c0 1.2.3 2.1.9 2.7L27 24 7.4 4.6Z"/>
-              <path fill="#00D6FF" d="M27 24 7.4 4.6c.9-.9 2.3-1 3.9-.1l24.2 13.7L27 24Z"/>
-              <path fill="#FFCE00" d="m27 24 8.5-5.8 4.3 2.5c2.2 1.2 2.2 4.4 0 5.6l-4.3 2.5L27 24Z"/>
-              <path fill="#FF3A44" d="M27 24 7.4 43.4c.9.9 2.3 1 3.9.1l24.2-13.7L27 24Z"/>
-            </svg>
-            <span>
-              <small data-i18n="home.storeSmall">Google Play'den</small>
-              <span data-i18n="home.storeMain">İndir</span>
-            </span>
-          </a>
-        </div>
-        <p class="developer" data-i18n="common.developer">Abrebo Studio tarafından geliştirildi</p>
+      <div class="say">
+        <h1><span class="tr">Kapı çaldı mı?</span><span class="en">Was that the door?</span></h1>
+        <p class="tr">Kulaklık takılıyken ya da arka odadayken zil çalarsa telefonun haber versin.</p><p class="en">Headphones on or in the back room? Your phone tells you when the doorbell rings.</p>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.abrebo.doorbellalert"><span class="tr">Google Play’den indir</span><span class="en">Get it on Google Play</span></a>
       </div>
+      <button type="button" class="scene" aria-pressed="false"><span class="vh"><span class="tr">Zile bas, kapı açılsın</span><span class="en">Ring the bell to open the door</span></span><svg viewBox="-82 -103 158 115" aria-hidden="true"><rect x="-190" y="-60" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="-176" y="-20" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="-150" y="-92" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="-128" y="-44" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="-100" y="-12" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="-84" y="-78" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="-70" y="-100" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="66" y="-20" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="74" y="-96" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="96" y="-60" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="112" y="-18" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="-4" y="-104" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="52" y="-108" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="-205" y="-104" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="120" y="-88" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><rect x="-58" y="-30" width="13" height="5" rx="1" fill="#fff" opacity=".06"/><g class="lit"><defs><radialGradient id="l"><stop stop-color="#FFE6AE" stop-opacity="0.6"/><stop offset="1" stop-color="#FFE6AE" stop-opacity="0"/></radialGradient></defs><circle cx="28" cy="-78" r="100" fill="url(#l)"/></g><rect x="-300" y="0" width="600" height="40" rx="0" fill="#14233C"/><path fill="#C3CDDA" d="M-51,0V-64.0A26.0,26.0 0 0 1 1,-64.0V0Z"/><rect x="-56" y="-3" width="62" height="5.5" rx="1" fill="#C3CDDA"/><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#FFE6AE"/><stop offset="1" stop-color="#E0AC4B"/></linearGradient></defs><path fill="url(#g)" d="M-47,-3V-64.0A22.0,22.0 0 0 1 -3,-64.0V-3Z"/><circle cx="-18" cy="-50" r="6.5" fill="#14233C"/><path fill="#14233C" d="M-29,-3V-30A11,11 0 0 1 -7,-30V-3Z"/><path fill="#8F2D45" class="ajar" d="M-47,-3V-64Q-44,-79 -32,-83V1Z"/><circle cx="-35" cy="-30" r="2" fill="#E0AC4B"/><g class="shut"><path fill="#8F2D45" d="M-47,-3V-64.0A22.0,22.0 0 0 1 -3,-64.0V-3Z"/><rect x="-42" y="-66" width="14" height="28" rx="2" fill="#632A40"/><rect x="-42" y="-32" width="14" height="22" rx="2" fill="#632A40"/><rect x="-22" y="-66" width="14" height="28" rx="2" fill="#632A40"/><rect x="-22" y="-32" width="14" height="22" rx="2" fill="#632A40"/><circle cx="-7.5" cy="-35" r="2" fill="#E0AC4B"/></g><g transform="translate(-66,1)"><g fill="#4F7E5E"><circle cy="-27" r="7.5"/><circle cy="-17" r="5"/><path d="M-.7,-20H.7V-9H-.7Z"/></g><path fill="#C3CDDA" d="M-6,-11H6L4.4,0H-4.4Z"/></g><g transform="translate(28,-78)"><path stroke="#14233C" stroke-width="1.6" stroke-linecap="round" d="M0,-12V-7"/><path fill="#14233C" d="M-7,-5L0,-10L7,-5Z"/><path class="lamp" fill="#FFE6AE" d="M-5.5,-5H5.5L4,7H-4Z"/><rect x="-5" y="6.5" width="10" height="2.5" rx="1" fill="#14233C"/></g><g class="plate"><g transform="translate(28,-36)"><circle r="23.5" fill="none" stroke="#FFE6AE" stroke-width="1.2" opacity="0.5"/><circle r="29" fill="none" stroke="#FFE6AE" stroke-width="1.2" opacity="0.25"/><rect x="-15" y="-19" width="30" height="40" rx="5" fill="#14233C"/><rect x="-15" y="-20" width="30" height="40" rx="5" fill="#C3CDDA"/><circle cx="-11.5" cy="-16.5" r=".9" fill="#7A879B"/><circle cx="-11.5" cy="16.5" r=".9" fill="#7A879B"/><circle cx="11.5" cy="-16.5" r=".9" fill="#7A879B"/><circle cx="11.5" cy="16.5" r=".9" fill="#7A879B"/><circle cy="1.2" r="12" fill="#B98431"/><circle r="11.6" fill="#E0AC4B"/><g transform="rotate(12 0 -6)" fill="#14233C"><path d="M-6,3.6L-4.4,1.4V-1.6C-4.4,-8 4.4,-8 4.4,-1.6V1.4L6,3.6Z"/><circle cy="5.4" r="1.5"/></g></g></g></svg></button>
     </section>
-
-    <section class="app-sections" aria-label="App features">
-      <article class="feature-card">
-        <p class="eyebrow" data-i18n="home.featuresEyebrow">Öne çıkanlar</p>
-        <h2 data-i18n="home.featuresTitle">Kapı zilini asla kaçırmayın</h2>
-        <p data-i18n="home.featuresCopy">Kapı Zili Uyarısı, oyun oynarken, yoğun çalışırken, başka bir odadayken veya yüksek sesli ortamlarda kapı zilini kaçırmanızı önleyen kullanışlı bir çözümdür.</p>
-        <ul class="feature-list">
-          <li data-i18n="home.featureOne">Kapı zilini otomatik olarak algılar.</li>
-          <li data-i18n="home.featureTwo">Telefonunuzu titreştirerek ve ses çalarak sizi uyarır.</li>
-          <li data-i18n="home.featureThree">Kulaklık veya gürültü engelleyici kulaklık kullanırken kapı zilini kaçırmanızı önler.</li>
-          <li data-i18n="home.featureFour">İşitme kaybı olan kullanıcılar ve gürültülü ortamlarda çalışanlar için destek sağlar.</li>
-          <li data-i18n="home.featureFive">Müzik dinlerken, elektrikli süpürge çalıştırırken veya mutfakta yemek yaparken yardımcı olur.</li>
-          <li data-i18n="home.featureSix">Arka planda çalışır ve pro seçenekleriyle daha fazla özellik sunar.</li>
-        </ul>
-      </article>
+    <section class="paper">
+      <ol class="steps"><li><div><h3 class="tr">Zil düğmesine bas</h3><h3 class="en">Press the bell button</h3><p class="tr">Kapı lambası yanar ve telefonun dinlemeye başlar. Ekran kapansa da sürer.</p><p class="en">The porch lamp lights up and your phone starts listening, even with the screen off.</p></div><img class="tr" src="assets/tr_listen.webp" alt="Dinleme ekranı" width="540" height="1200" loading="lazy"><img class="en" src="assets/en_listen.webp" alt="Listening screen" width="540" height="1200" loading="lazy"></li><li><div><h3 class="tr">Zil çalınca haber alırsın</h3><h3 class="en">Get told when it rings</h3><p class="tr">Telefonun titrer ya da seçtiğin sesle çalar. Susturunca dinlemeye devam eder.</p><p class="en">Your phone vibrates or plays the sound you picked. Silence it and it keeps listening.</p></div><img class="tr" src="assets/tr_ring.webp" alt="Zil çaldı uyarısı" width="540" height="1200" loading="lazy"><img class="en" src="assets/en_ring.webp" alt="Doorbell alert" width="540" height="1200" loading="lazy"></li><li><div><h3 class="tr">Kendi zilini tanıt</h3><h3 class="en">Teach it your bell</h3><p class="tr">Zilini bir kez çal, uygulamanın duyduklarından doğru olanları işaretle.</p><p class="en">Ring your doorbell once and tick the right ones among what the app heard.</p></div><img class="tr" src="assets/tr_teach.webp" alt="Zilini tanıt ekranı" width="540" height="1200" loading="lazy"><img class="en" src="assets/en_teach.webp" alt="Teach it your bell screen" width="540" height="1200" loading="lazy"></li><li><div><h3 class="tr">Uyarını seç</h3><h3 class="en">Choose your alert</h3><p class="tr">Titreşim ve flaş ücretsiz. Zil panelindeki 24 uyarı sesi Pro’da.</p><p class="en">Vibration and flash are free. The 24 sounds on the bell panel are in Pro.</p></div><img class="tr" src="assets/tr_sounds.webp" alt="Zil paneli" width="540" height="1200" loading="lazy"><img class="en" src="assets/en_sounds.webp" alt="Bell panel" width="540" height="1200" loading="lazy"></li></ol>
+      <h2><span class="tr">Bilmen gerekenler</span><span class="en">Good to know</span></h2>
+      <dl class="facts"><div><dt><span class="tr">Sesin evinde kalır</span><span class="en">What it hears stays home</span></dt><dd><span class="tr">Mikrofonun duydukları telefonunda işlenir. Kaydedilmez, hiçbir yere gönderilmez.</span><span class="en">Microphone sound is processed on your phone. It is never recorded or sent anywhere.</span></dd></div><div><dt><span class="tr">Uyarı aynı telefonda çalar</span><span class="en">The alert plays on that phone</span></dt><dd><span class="tr">Dinleyen telefon uyarır, başka bir telefona bildirim göndermez.</span><span class="en">The phone that listens is the one that alerts you. It doesn’t notify another phone.</span></dd></div><div><dt><span class="tr">Önce kendi zilinle dene</span><span class="en">Try it with your own bell</span></dt><dd><span class="tr">Zil çok kısıksa, telefon uzaktaysa ya da ortam gürültülüyse zil kaçabilir.</span><span class="en">A very quiet bell, a distant phone or a noisy room can make it miss a ring.</span></dd></div><div><dt><span class="tr">Uzun sürecekse şarja tak</span><span class="en">Plug it in for long stretches</span></dt><dd><span class="tr">Dinleme pil kullanır. Telefon yeniden başlarsa dinlemeyi tekrar açman gerekir.</span><span class="en">Listening uses battery. After a restart, turn listening on again.</span></dd></div><div><dt><span class="tr">Güvenlik ya da sağlık cihazı değildir</span><span class="en">Not a safety or medical device</span></dt><dd><span class="tr">İşitme desteği için tek başına ona güvenme.</span><span class="en">Don’t rely on it alone for hearing support.</span></dd></div></dl>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <p data-i18n="common.footer">&copy; 2026 Abrebo Studio. Tüm hakları saklıdır.</p>
+  <script>document.querySelector('.scene').addEventListener('click', function () { this.setAttribute('aria-pressed', String(this.getAttribute('aria-pressed') !== 'true')); });</script>
+  <footer class="foot">
+    <span>© 2026 Abrebo Studio</span>
+    <a href="https://abrebo-studio.pages.dev/"><span class="tr">Diğer uygulamalar</span><span class="en">More apps</span></a>
   </footer>
 </body>
 </html>
